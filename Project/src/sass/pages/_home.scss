@@ -1,0 +1,200 @@
+body {
+    // font-family: "Open Sans", sans-serif; 
+    background-color: $background-color;
+    color: $text-color;
+}
+
+.correct{
+    transition: 1s;
+        transform-style: preserve-3d;
+        background-color: $first-color !important;
+}
+.exists{
+    transition: 1s;
+        transform-style: preserve-3d;
+        background-color: $second-color !important;
+}
+.wrong{
+    transition: 1s;
+        transform-style: preserve-3d;
+        background-color: $third-color !important;
+}
+.game-box{
+    
+    .introduction-game{
+// display: none;
+        text-align: center;
+
+        h1{
+            font-size: 60px;
+        }
+        .start-game-buttons{
+            margin-top: 30px;
+
+//             .choose-letter-count{
+//                 .letter-count{
+
+// }
+//             }
+            
+        }
+    }
+    .game-review-screen{
+        border: 1px solid #ffffff24;
+            padding: 30px;
+        display: none;
+        grid-template-columns: 1fr 1fr 1fr;
+        .game-settings-left
+        {
+.trying-count{
+    margin-right: 25px;
+        font-weight: bold;
+        font-size: 25px;
+    }
+}
+
+    
+        .row-container {
+            display: grid;
+            justify-content: center;
+            -moz-column-gap: 10px;
+            column-gap: 10px;
+            row-gap: 10px;
+            align-items: center;
+            grid-template-columns: 1fr;   
+    .row{
+        display: flex;
+            column-gap: 10px;
+    .game-cell{
+        background-color: #202938;
+            border-radius: 5px;
+            height: 70px;
+            width: 70px;
+            font-size: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            user-select: none;
+            font-weight: bold;
+    }
+}
+}
+.game-settings-right{
+    text-align: right;
+        /* height: 100%; */
+        display: flex;
+        flex-wrap: wrap;
+
+        .menue{
+            height: 50%;
+            .settings {
+                transition: 0.5s;
+                    display: none;
+                }
+            margin-left: auto;
+        ul{
+            padding: 0;
+            text-align: center;
+            list-style: none;
+            li{
+                cursor: pointer;
+                background-color: $third-color;
+                    padding: 8px;
+                    border-radius: 3px;
+                i{
+                        font-size: 20px;
+                }
+
+                &:not(:last-of-type){
+                    margin-bottom: 10px;   
+                }
+            }
+ 
+                        .menue-icon {
+                            margin-bottom: 20px !important;
+                        }
+            
+        }
+    }
+
+.game-details{
+    width: 100%;
+        text-align: center;
+
+        .points-progress{
+            font-weight: bold;
+                font-size: 25px;
+                margin-bottom: 20px
+        }
+        .buttons{
+            button{
+                border: none;
+                    padding: 6px 11px;
+                    font-size: 15px;
+                    font-weight: bold;
+                    background-color: $third-color;
+                    cursor: pointer;
+                    color: white;
+            }
+                        padding-bottom: 20px;
+                        font-weight: bold;
+        }
+
+}
+}
+
+}        
+.end-game{
+    display: none;
+    position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        background-color: #00000057;
+        // display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .content{
+            display: flex;
+                flex-wrap: wrap;
+                padding: 20px;
+                border: 1px solid #ffffff30;
+                   width: 400px;
+                   h1{
+                    width: 100%;
+                        text-align: center;
+                        margin-bottom: 29px;
+                   }
+                   .info-box{
+                    width: 150px;
+                        /* width: 100%; */
+                        margin-left: auto;   margin: auto;
+          
+                .word{
+                    margin-bottom: 20px;
+                    width: 180px;
+                    h3{
+                        text-align: center;
+                            border-bottom: 1px solid #ffffff70;
+                            margin-bottom: 10px;padding-bottom: 2px;
+                    }
+                    .word-span{
+margin-right: 20px;
+                    }
+                }
+            }
+            .button{
+                width: 100%;
+                    text-align: center;
+                    margin-top: 25px;
+                    button
+                    {
+                        padding: 7px 10px;  font-weight: bold;
+                        cursor: pointer;
+                    }
+            }
+        }
+}
+}

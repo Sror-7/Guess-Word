@@ -1,0 +1,148 @@
+.button-game-style {
+  background-color: #12b882;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 21px;
+  border-radius: 5px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  height: 100%;
+  padding: 0 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.display-n {
+  display: none;
+}
+
+body {
+  background-color: #111828;
+  color: white;
+}
+
+.correct {
+  transition: 1s;
+  transform-style: preserve-3d;
+  background-color: #12b882 !important;
+}
+
+.exists {
+  transition: 1s;
+  transform-style: preserve-3d;
+  background-color: #f79c0c !important;
+}
+
+.wrong {
+  transition: 1s;
+  transform-style: preserve-3d;
+  background-color: #202938 !important;
+}
+
+.game-box .introduction-game {
+  text-align: center;
+}
+.game-box .introduction-game h1 {
+  font-size: 60px;
+}
+.game-box .introduction-game .start-game-buttons {
+  margin-top: 30px;
+}
+.game-box .game-review-screen {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.game-box .game-review-screen .game-settings-left .trying-count {
+  margin-right: 25px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.game-box .game-review-screen .row-container {
+  display: grid;
+  justify-content: center;
+  -moz-column-gap: 10px;
+  column-gap: 10px;
+  row-gap: 10px;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+.game-box .game-review-screen .row-container .row {
+  display: flex;
+  column-gap: 10px;
+}
+.game-box .game-review-screen .row-container .row .game-cell {
+  background-color: #202938;
+  border-radius: 5px;
+  height: 70px;
+  width: 70px;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  font-weight: bold;
+}
+.game-box .game-review-screen .game-settings-right {
+  text-align: right;
+  /* height: 100%; */
+  display: flex;
+  flex-wrap: wrap;
+}
+.game-box .game-review-screen .game-settings-right .menue {
+  margin-left: auto;
+}
+.game-box .game-review-screen .game-settings-right .menue ul {
+  padding: 0;
+  text-align: center;
+  list-style: none;
+}
+.game-box .game-review-screen .game-settings-right .menue ul li {
+  cursor: pointer;
+  background-color: #202938;
+  padding: 8px;
+  border-radius: 3px;
+}
+.game-box .game-review-screen .game-settings-right .menue ul li i {
+  font-size: 20px;
+}
+.game-box
+  .game-review-screen
+  .game-settings-right
+  .menue
+  ul
+  li:not(:last-of-type) {
+  margin-bottom: 10px;
+}
+.game-box .game-review-screen .game-settings-right .menue ul .menue-icon {
+  margin-bottom: 20px !important;
+}
+.game-box .game-review-screen .game-settings-right .game-details {
+  width: 100%;
+  text-align: center;
+}
+.game-box
+  .game-review-screen
+  .game-settings-right
+  .game-details
+  .points-progress {
+  font-weight: bold;
+  font-size: 25px;
+  margin-bottom: 20px;
+} /*# sourceMappingURL=main.css.map */

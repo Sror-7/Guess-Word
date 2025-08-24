@@ -1,0 +1,90 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Guess Word Game
+    link(rel="stylesheet" href="css/main.css")
+    link(rel="stylesheet", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css")
+
+  body
+    .container
+      .game-box
+        .introduction-game
+          h1.game-name Guess Word
+          .start-game-buttons
+            .play
+              button(class="button-game-style") Start Game
+            .choose-letter-count(class="display-n")
+              button(class="button-game-style btn-minus")
+                <i class="fa-solid fa-arrow-left"></i>
+              button(class="button-game-style letter-count") 4 Letter
+              button(class="button-game-style btn-plus")
+                <i class="fa-solid fa-arrow-right"></i>
+
+        .game-review-screen
+          .game-settings-left
+            .trying-count 
+              span(class="trying") 1
+              span /
+              span(class="time-count") 5
+          .row-container
+          .game-settings-right
+            .menue
+              ul
+                li(class="menue-icon")
+                  <i class="fa-solid fa-bars"></i>
+                ul(class="settings")
+                  li(class="mute")
+                    <i class="fa-solid fa-volume-off"></i>
+                  li(class="full-screen")
+                    <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                  li(class="leave")
+                    <i class="fa-solid fa-right-from-bracket"></i>
+            .game-details
+              .points-progress
+                .points 100PTS
+                .progress
+              .buttons
+                button(class="give-up") Give Up
+              p.word-status
+
+        .end-game
+          .content
+            h1 Game Info
+            .info-box
+              //- .word
+              //-   h3 Word 1
+              //-   span(class="word-span") Word: 
+              //-     span Sror
+              //-   span(class="pts-span") PTS:
+              //-     span 82
+              //- .word
+              //-   h3 Word 1
+              //-   span(class="word-span") Word: 
+              //-     span Sror
+              //-   span(class="pts-span") PTS:
+              //-     span 82
+              //- .word
+              //-   h3 Word 1
+              //-   span(class="word-span") Word: 
+              //-     span Sror
+              //-   span(class="pts-span") PTS:
+              //-     span 82
+              //- .word
+              //-   h3 Word 1
+              //-   span(class="word-span") Word: 
+              //-     span Sror
+              //-   span(class="pts-span") PTS:
+              //-     span 82
+              //- .word
+              //-   h3 Word 1
+              //-   span(class="word-span") Word: 
+              //-     span Sror
+              //-   span(class="pts-span") PTS:
+              //-     span 82
+            .button
+              button Restart Game
+
+    script(type="module" src="js/ts/main.js")
+

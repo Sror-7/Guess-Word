@@ -1,0 +1,45 @@
+// word-list.ts
+
+export const words4: string[] = [
+    "game", "love", "dark", "jump", "tree", "milk", "fish", "blue", "cool", "rock",
+    "snow", "wind", "fire", "time", "ring", "frog", "bear", "wolf", "moon", "star",
+    "pain", "hope", "fear", "rain", "road", "hill", "boat", "dust", "bird", "gift",
+    "mask", "lamp", "card", "book", "coin", "bell", "clay", "wall", "hand", "door"
+  ];
+  
+  export const words5: string[] = [
+    "apple", "sweet", "world", "stone", "grape", "train", "light", "smile", "dream", "water",
+    "brick", "blade", "glass", "magic", "lucky", "river", "peace", "cloud", "shine", "plant",
+    "crown", "power", "heart", "storm", "flame", "voice", "scale", "track", "start", "horse",
+    "cabin", "sword", "beach", "candy", "fight", "laser", "movie", "piano", "shirt", "tower"
+  ];
+  
+  export const words6: string[] = [
+    "banana", "planet", "rocket", "castle", "magnet", "forest", "silver", "danger", "orange", "gentle",
+    "battle", "castle", "circle", "flavor", "singer", "winter", "spirit", "flower", "chance", "double",
+    "parade", "random", "travel", "hunter", "glance", "luxury", "pirate", "modern", "buffer", "pocket",
+    "guitar", "broken", "smooth", "switch", "summer", "golden", "system", "school", "market", "planet"
+  ];
+  
+
+  export function getRandomWord(length: number)
+  { 
+    let randomIndex = 0;
+
+    if(length === 4)
+    {
+        randomIndex = Math.floor(Math.random() * words4.length);
+        return words4[randomIndex];
+    }
+    else if(length === 5)
+    {
+        randomIndex = Math.floor(Math.random() * words5.length);
+        return words5[randomIndex];
+    }
+    else
+    {
+        randomIndex = Math.floor(Math.random() * words6.length);
+        return words6[randomIndex];
+    }
+
+  }

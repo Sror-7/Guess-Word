@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Word Game</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="game-box">
+        <div class="introduction-game">
+          <h1 class="game-name">Guess Word</h1>
+          <div class="start-game-buttons">
+            <div class="play">
+              <button class="button-game-style">Start Game</button>
+            </div>
+            <div class="choose-letter-count display-n">
+              <button class="button-game-style btn-minus"><i class="fa-solid fa-arrow-left"></i></button>
+              <button class="button-game-style letter-count">4 Letter</button>
+              <button class="button-game-style btn-plus"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="game-review-screen">
+          <div class="game-settings-left">
+            <div class="trying-count"> <span class="trying">1</span><span>/</span><span class="time-count">5</span></div>
+          </div>
+          <div class="row-container"></div>
+          <div class="game-settings-right">
+            <div class="menue">
+              <ul>
+                <li class="menue-icon"><i class="fa-solid fa-bars"></i></li>
+                <ul class="settings">
+                  <li class="mute"><i class="fa-solid fa-volume-off"></i></li>
+                  <li class="full-screen"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></li>
+                  <li class="leave"><i class="fa-solid fa-right-from-bracket"></i></li>
+                </ul>
+              </ul>
+            </div>
+            <div class="game-details">
+              <div class="points-progress">
+                <div class="points">100PTS</div>
+                <div class="progress"></div>
+              </div>
+              <div class="buttons">
+                <button class="give-up">Give Up</button>
+              </div>
+              <p class="word-status"></p>
+            </div>
+          </div>
+        </div>
+        <div class="end-game">
+          <div class="content">
+            <h1>Game Info</h1>
+            <div class="info-box"></div>
+            <div class="button">
+              <button>Restart Game</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="js/ts/main.js"></script>
+  </body>
+</html>

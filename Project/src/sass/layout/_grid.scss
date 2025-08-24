@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+}
+html,body{
+    height: 100%;
+    margin:0;
+    padding: 0;
+}
+
+.container{
+    height: 100%;
+    padding: 0 25px;
+    display: flex;
+    justify-content: center;align-items: center;
+}
+
+.display-n{
+    display: none !important;
+}
+.display-b{
+    display: block !important;
+}

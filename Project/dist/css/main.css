@@ -1,0 +1,217 @@
+.button-game-style {
+  background-color: #12b882;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 21px;
+  border-radius: 5px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  height: 100%;
+  padding: 0 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.display-n {
+  display: none !important;
+}
+
+.display-b {
+  display: block !important;
+}
+
+body {
+  background-color: #111828;
+  color: white;
+}
+
+.correct {
+  transition: 1s;
+  transform-style: preserve-3d;
+  background-color: #12b882 !important;
+}
+
+.exists {
+  transition: 1s;
+  transform-style: preserve-3d;
+  background-color: #f79c0c !important;
+}
+
+.wrong {
+  transition: 1s;
+  transform-style: preserve-3d;
+  background-color: #202938 !important;
+}
+
+.game-box .introduction-game {
+  text-align: center;
+}
+.game-box .introduction-game h1 {
+  font-size: 60px;
+}
+.game-box .introduction-game .start-game-buttons {
+  margin-top: 30px;
+}
+.game-box .game-review-screen {
+  border: 1px solid rgba(255, 255, 255, 0.1411764706);
+  padding: 30px;
+  display: none;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.game-box .game-review-screen .game-settings-left .trying-count {
+  margin-right: 25px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.game-box .game-review-screen .row-container {
+  display: grid;
+  justify-content: center;
+  -moz-column-gap: 10px;
+  column-gap: 10px;
+  row-gap: 10px;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+.game-box .game-review-screen .row-container .row {
+  display: flex;
+  -moz-column-gap: 10px;
+  column-gap: 10px;
+}
+.game-box .game-review-screen .row-container .row .game-cell {
+  background-color: #202938;
+  border-radius: 5px;
+  height: 70px;
+  width: 70px;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-weight: bold;
+}
+.game-box .game-review-screen .game-settings-right {
+  text-align: right;
+  /* height: 100%; */
+  display: flex;
+  flex-wrap: wrap;
+}
+.game-box .game-review-screen .game-settings-right .menue {
+  height: 50%;
+  margin-left: auto;
+}
+.game-box .game-review-screen .game-settings-right .menue .settings {
+  transition: 0.5s;
+  display: none;
+}
+.game-box .game-review-screen .game-settings-right .menue ul {
+  padding: 0;
+  text-align: center;
+  list-style: none;
+}
+.game-box .game-review-screen .game-settings-right .menue ul li {
+  cursor: pointer;
+  background-color: #202938;
+  padding: 8px;
+  border-radius: 3px;
+}
+.game-box .game-review-screen .game-settings-right .menue ul li i {
+  font-size: 20px;
+}
+.game-box .game-review-screen .game-settings-right .menue ul li:not(:last-of-type) {
+  margin-bottom: 10px;
+}
+.game-box .game-review-screen .game-settings-right .menue ul .menue-icon {
+  margin-bottom: 20px !important;
+}
+.game-box .game-review-screen .game-settings-right .game-details {
+  width: 100%;
+  text-align: center;
+}
+.game-box .game-review-screen .game-settings-right .game-details .points-progress {
+  font-weight: bold;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.game-box .game-review-screen .game-settings-right .game-details .buttons {
+  padding-bottom: 20px;
+  font-weight: bold;
+}
+.game-box .game-review-screen .game-settings-right .game-details .buttons button {
+  border: none;
+  padding: 6px 11px;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: #202938;
+  cursor: pointer;
+  color: white;
+}
+.game-box .end-game {
+  display: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.3411764706);
+  justify-content: center;
+  align-items: center;
+}
+.game-box .end-game .content {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1882352941);
+  width: 400px;
+}
+.game-box .end-game .content h1 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 29px;
+}
+.game-box .end-game .content .info-box {
+  width: 150px;
+  /* width: 100%; */
+  margin-left: auto;
+  margin: auto;
+}
+.game-box .end-game .content .info-box .word {
+  margin-bottom: 20px;
+  width: 180px;
+}
+.game-box .end-game .content .info-box .word h3 {
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4392156863);
+  margin-bottom: 10px;
+  padding-bottom: 2px;
+}
+.game-box .end-game .content .info-box .word .word-span {
+  margin-right: 20px;
+}
+.game-box .end-game .content .button {
+  width: 100%;
+  text-align: center;
+  margin-top: 25px;
+}
+.game-box .end-game .content .button button {
+  padding: 7px 10px;
+  font-weight: bold;
+  cursor: pointer;
+}

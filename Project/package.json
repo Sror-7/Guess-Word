@@ -1,0 +1,21 @@
+{
+  "name": "sror",
+  "version": "1.0.0",
+  "description": "Gulp Package",
+  "main": "gulpfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sror Hassan",
+  "license": "ISC",
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^9.0.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-pug": "^5.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-typescript": "^6.0.0-alpha.1",
+    "typescript": "^5.8.3",
+    "undici-types": "^7.10.0"
+  }
+}
